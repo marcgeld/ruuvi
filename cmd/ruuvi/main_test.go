@@ -233,9 +233,9 @@ func TestRun_Encode_Success(t *testing.T) {
 	os.Args = []string{"ruuvi", "encode", "--json", string(j)}
 
 	out, stderr := captureStdoutStderr(func() {
-		err := run()
-		if err != nil {
-			t.Fatalf("run() returned error: %v", err)
+		runErr := run()
+		if runErr != nil {
+			t.Fatalf("run() returned error: %v", runErr)
 		}
 	})
 
