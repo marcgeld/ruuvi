@@ -279,4 +279,3 @@ func TestEncodeFormat3_RoundTrip(t *testing.T) {
 func floatEquals(a, b, tolerance float64) bool {
 	return math.Abs(a-b) <= tolerance
 }
-

@@ -41,11 +41,11 @@ func DetectFormat(data []byte) (DataFormat, error) {
 // DecodedData represents decoded RuuviTag data from any supported format.
 // Only one of the format-specific fields will be populated based on the detected format.
 type DecodedData struct {
-	Format  DataFormat
 	Format2 *Format2Data
 	Format3 *Format3Data
 	Format4 *Format4Data
 	Format5 *Format5Data
+	Format  DataFormat
 }
 
 // Decode automatically detects and decodes RuuviTag data from raw bytes.
